@@ -5,7 +5,7 @@ on:
     inputs:
       environment:
         description: 'tag e name da image'
-        tag_image_build: ${{ inputs.image-build }}
+        tag_image_build: ${{ inputs.image_build }}
         image_name: ${{ inputs.image_name }}
         required: true
         type: string
