@@ -2,11 +2,11 @@ name: Listar e analisar imagens Docker
 on:
   workflow_dispatch:
     inputs:
-      image_version:
-        description: 'versao da imagem que sera baixada pelo docker'
-        default: 'jpdiasdocker/api-contas:1.0.1'
-        required: true
-        type: string
+      image_version: ${{inputs.image_version}}
+      description: 'versao da imagem que sera baixada pelo docker'
+      default: 'jpdiasdocker/api-contas:1.0.1'
+      required: true
+      type: string
 env:
   REGISTRY: docker.io
   COMPARE_TAG: latest        
