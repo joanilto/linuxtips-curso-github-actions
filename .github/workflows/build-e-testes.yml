@@ -1,14 +1,14 @@
-Nome: Workflow para build de imagens Dockere
+Nome: Workflow para build de imagens Docker
 
 on: 
   workflow_dispatch:
     inputs:
       environment:
-      description: tag e name da image
-      tag-image-build: ${{inputs.image-build}}
-      image name: ${{inputs.image_name}}
-      required: true
-      type: string
+        description: tag e name da image
+        tag-image-build: ${{inputs.image-build}}
+        image name: ${{inputs.image_name}}
+        required: true
+        type: string
 
         
 
@@ -36,7 +36,7 @@ jobs:
       with:
         context: https://github.com/joanilto/linuxtips-workspace/#/dev/projetos/desafio-final-dk8s/semana-1/apps/api-contas
         push: true
-        tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:latest    
+        tags: ${{ env.REGISTRY }}/${{ env.image name }}:latest    
 
 
   
